@@ -18,16 +18,7 @@
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
-                "inlineTitle": null,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "⬆️⬆️ Start Here ⬆️⬆️"
@@ -219,7 +210,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "67900e823d503aad",
+  "active": "a4b09e151991bda9",
   "lastOpenFiles": [
     "⬆️⬆️ Start Here ⬆️⬆️.md"
   ]
