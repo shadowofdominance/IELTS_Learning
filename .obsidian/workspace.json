@@ -207,11 +207,19 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "templater-obsidian:Templater": false
     }
   },
   "active": "a4b09e151991bda9",
   "lastOpenFiles": [
-    "⬆️⬆️ Start Here ⬆️⬆️.md"
+    "Marks Distribution and Details.md",
+    "⬆️⬆️ Start Here ⬆️⬆️.md",
+    "Templates",
+    "Mock Test Scores.md",
+    "Mistake Log.md",
+    "Resources.md",
+    "What I Wish I Knew.md",
+    "Vocabulary.md"
   ]
 }
