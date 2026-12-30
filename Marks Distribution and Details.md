@@ -134,3 +134,12 @@ Marked on four equal criteria: Fluency and Coherence, Lexical Resource, Grammati
 ## Other reference
 
 - [Physics Wallah: 2027 fee change](https://www.pw.live/study-abroad/ielts/exams/ielts-2027)
+
+## Where to go next?
+
+Follow the indexes for all 4 skills
+
+- [[Listening Index]]
+- [[Reading Index]]
+- [[Writing Index]]
+- [[Speaking Index]]
