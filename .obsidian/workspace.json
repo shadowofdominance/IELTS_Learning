@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Reading/Reading strategies.md",
+                "file": "Reading/Reading Resources.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Reading strategies"
+              "title": "Reading Resources"
             }
           },
           {
@@ -199,7 +199,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Reading/Reading strategies.md",
+                "file": "Reading/Reading Resources.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -231,8 +231,8 @@
   "active": "a4b09e151991bda9",
   "lastOpenFiles": [
     "Reading/Reading Index.md",
-    "Reading/Listening Resources.md",
     "Reading/Reading strategies.md",
+    "Reading/Reading Resources.md",
     "⬆️⬆️ Start Here ⬆️⬆️.md",
     "Marks Distribution and Details.md",
     "What I Wish I Knew.md",

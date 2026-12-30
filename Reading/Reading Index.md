@@ -46,5 +46,5 @@ Have a look at the reading strategies:
 [[Reading strategies]]
 
 Or have a look at the resources:
-[[Listening Resources]]
+[[Reading Resources]]
 
