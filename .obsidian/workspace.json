@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "⬆️⬆️ Start Here ⬆️⬆️.md",
+                "file": "Marks Distribution and Details.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "⬆️⬆️ Start Here ⬆️⬆️"
+              "title": "Marks Distribution and Details"
             }
           }
         ]
@@ -104,7 +104,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 332.86328125
   },
   "right": {
     "id": "28fc80b7d53b46b2",
@@ -120,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "⬆️⬆️ Start Here ⬆️⬆️.md",
+                "file": "Marks Distribution and Details.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "⬆️⬆️ Start Here ⬆️⬆️.md",
+                "file": "Marks Distribution and Details.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -182,7 +182,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "⬆️⬆️ Start Here ⬆️⬆️.md",
+                "file": "Marks Distribution and Details.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -213,11 +213,11 @@
   },
   "active": "a4b09e151991bda9",
   "lastOpenFiles": [
-    "Marks Distribution and Details.md",
     "⬆️⬆️ Start Here ⬆️⬆️.md",
+    "Marks Distribution and Details.md",
+    "Mistake Log.md",
     "Templates",
     "Mock Test Scores.md",
-    "Mistake Log.md",
     "Resources.md",
     "What I Wish I Knew.md",
     "Vocabulary.md"

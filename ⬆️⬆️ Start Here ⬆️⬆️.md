@@ -30,11 +30,14 @@ Usually Universities prefer at least 6.5 which is the general requirements and i
 3. Spend the most time on your weakest skill
 4. Log every mistake
 
-## Index
+## Where to go next?
+Have a look at these:
 - [[Reading Index]]
 - [[Listening Index]]
 - [[Writing Index]]
 - [[Speaking Index]]
+
+Miscellaneous:
 - [[Mistake Log]]
 - [[Mock Test Scores]]
 - [[Vocabulary]]
