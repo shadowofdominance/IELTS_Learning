@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Listening/Listening Index.md",
+                "file": "Reading/Reading strategies.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Listening Index"
+              "title": "Reading strategies"
+            }
+          },
+          {
+            "id": "0a111fdef5338543",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Reading/Reading strategies.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Reading strategies"
             }
           }
         ]
@@ -104,7 +121,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 332.86328125
+    "width": 373.78125
   },
   "right": {
     "id": "28fc80b7d53b46b2",
@@ -182,7 +199,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Listening/Listening Index.md",
+                "file": "Reading/Reading strategies.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,7 +213,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 363.48828125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -213,22 +230,27 @@
   },
   "active": "a4b09e151991bda9",
   "lastOpenFiles": [
-    "Speaking/Speaking Index.md",
+    "Reading/Reading Index.md",
+    "Reading/Listening Resources.md",
+    "Reading/Reading strategies.md",
+    "⬆️⬆️ Start Here ⬆️⬆️.md",
     "Marks Distribution and Details.md",
+    "What I Wish I Knew.md",
     "Resources.md",
+    "Listening/Listening Index.md",
+    "Vocabulary Library",
+    "Untitled.md",
+    "Mistake Log",
+    "Speaking/Speaking Index.md",
     "Templates/Mistake Log.md",
-    "Templates/What I Wish I Knew.md",
     "Templates/Vocabulary.md",
     "Templates/Mock Test Scores.md",
-    "Listening/Listening Index.md",
-    "⬆️⬆️ Start Here ⬆️⬆️.md",
     "Writing/Writing Index.md",
     "Writing/Writing Task 2 Structure.md",
     "Writing/Task 2/Writing Task 2 Practice test 2.md",
     "Writing/Task 2/Writing Task 2 Practice test 1.md",
     "Writing/Task 2/Writing Task 2 Example 4.md",
     "START HERE.md",
-    "Reading/Reading Index.md",
     "Templates"
   ]
 }

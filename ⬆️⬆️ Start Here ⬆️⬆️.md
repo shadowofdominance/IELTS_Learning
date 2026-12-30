@@ -1,5 +1,8 @@
 # START HERE
 
+## About this Obsidian Vault
+This vault is designed to help people who want to prepare for their IELTS exams. It covers all the four skills and also has a lot of [[Resources]]. Click on links like these [[Resources]] in order to open that note or a web page! And most importantly practice well. 
+
 ## What is IELTS?
 **IELTS**, short for International English Language Testing System, is an exam
 that tests your English across 4 skills: Listening, Reading, Writing
@@ -37,9 +40,6 @@ Have a look at these:
 - [[Writing Index]]
 - [[Speaking Index]]
 
-Miscellaneous:
-- [[Mistake Log]]
-- [[Mock Test Scores]]
-- [[Vocabulary]]
+Others:
 - [[Resources]]
 - [[What I Wish I Knew]]
